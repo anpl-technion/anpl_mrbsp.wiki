@@ -1,0 +1,30 @@
+## mrbsp_ros tutorials
+
+---
+
+**Note**: these tutorials assume the anpl_mrbsp repository is installed at the following location in the filesystem:
+
+  **~/ANPL/infrastructure/mrbsp_ws/src/anpl_mrbsp**
+
+If it is installed elsewhere, change the path to anpl_mrbsp to the placed where it is installed.
+
+---
+
+
+#### Tutorials
+
+- **[Tutorial 1](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Tutorial%201)**:
+Load robot in gazebo, move it manually with the keyboard controller and view its sensors in RVIZ.
+
+- **[Tutorial 2](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Tutorial%202)**:
+Create a passive slam scenario for one robot. Move the robot with the keyboard controller and examine the results in matlab.
+
+- **[Tutorial 3](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Tutorial%203)**:
+Create an active scenario with two robots. Use the interactive action generator and choose manually the best trajectory in matlab.
+
+- **[Tutorial 4](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Tutorial%204)**:
+Create full active scenario. Use fully autonomous planner, with PRM sampling, and choose the best path according to cost function in C++.
+
+-----
+
+**[Back to anpl_mrbsp wiki home](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Home)**
