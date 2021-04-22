@@ -10,7 +10,6 @@
 * [Existing nodes](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Existing_nodes/Existing%20nodes)
 * [Existing scenarios](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Existing_scenarios/Existing%20scenarios)
 * [Tutorials](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Tutorials)
-* [Debugging with CLion](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Debugging_with_CLion/Debugging_with_CLion)
 * [Version changlog](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Version%20Changelog)
 * [FAQ](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/FAQ/FAQ)
 * [Remote Connection](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Remote%20Connection/Remote%20Connection)
