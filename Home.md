@@ -4,7 +4,7 @@
 
 
 ## Useful wiki pages:
-* [High level code structure](https://github.com/anpl-technion/anpl_mrbsp/wiki/High_level_code_structure/High%20level%20code%20structure)
+* [High level code structure](https://github.com/anpl-technion/anpl_mrbsp/wiki/High_level_code_structure)
 * [Implement new node](https://github.com/anpl-technion/anpl_mrbsp/wiki/Implement_new_node/Implement%20new%20node)
 * [Implement new scenario](https://github.com/anpl-technion/anpl_mrbsp/wiki/Generate_new_scenario/Generate%20new%20scenario)
 * [Existing nodes](https://github.com/anpl-technion/anpl_mrbsp/wiki/Existing_nodes/Existing%20nodes)
