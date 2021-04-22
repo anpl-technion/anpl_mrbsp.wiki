@@ -14,7 +14,7 @@
 
 In addition, the code can be implemented as centralized / decentralized system.
 
-You should read [anpl workshop](https://drive.google.com/open?id=1ecOGOr70-VjH3U75rVUnV2lrOQTgXUxp)
+You should read [anpl workshop](https://github.com/anpl-technion/anpl_mrbsp/wiki/ANPL_Software_Infrastructure_Workshop.pdf)
 
 -----
 
