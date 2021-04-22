@@ -13,7 +13,6 @@
 * [Debugging with CLion](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Debugging_with_CLion/Debugging_with_CLion)
 * [Version changlog](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Version%20Changelog)
 * [FAQ](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/FAQ/FAQ)
-* [Visual SLAM using ORB-SLAM2](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Visual%20SLAM%20using%20ORB-SLAM2)
 * [Remote Connection](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Remote%20Connection/Remote%20Connection)
 
 ## Overview
