@@ -12,7 +12,6 @@
 * [Tutorials](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Tutorials)
 * [Version changlog](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Version%20Changelog)
 * [FAQ](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/FAQ/FAQ)
-* [Remote Connection](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Remote%20Connection/Remote%20Connection)
 
 ## Overview
 
