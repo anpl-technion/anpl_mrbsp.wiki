@@ -10,7 +10,6 @@
 * [Existing nodes](https://github.com/anpl-technion/anpl_mrbsp/wiki/Existing_nodes/Existing%20nodes)
 * [Existing scenarios](https://github.com/anpl-technion/anpl_mrbsp/wiki/Existing_scenarios/Existing%20scenarios)
 * [Tutorials](https://github.com/anpl-technion/anpl_mrbsp/wiki/Tutorials/Tutorials)
-* [Version changlog]https://github.com/anpl-technion/anpl_mrbsp/wiki/Version%20Changelog)
 * [FAQ](https://github.com/anpl-technion/anpl_mrbsp/wiki/FAQ/FAQ)
 
 ## Overview
