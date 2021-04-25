@@ -59,6 +59,8 @@ The **anpl_mrbsp** packages have been tested under [ROS](http://wiki.ros.org) Me
 
 ## Installation (from sources)
 
+For easy installation, check installation scripts repository: [mrbsp_installation_scripts](https://github.com/anpl-technion/mrbsp_installation_scripts.git)
+
 #### Dependencies
 
 - [Robot Operating System (ROS)](http://wiki.ros.org) (middleware for robotics)
