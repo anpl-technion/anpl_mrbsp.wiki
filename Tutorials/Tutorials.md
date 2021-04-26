@@ -15,7 +15,7 @@ All the files necessary for the tutorial scenarios to run were created in advanc
 
 #### Tutorials
 
-- **[Tutorial 1](https://github.com/anpl-technion/anpl_mrbsp/wiki/Tutorial1)**:
+- **[Tutorial 1](https://github.com/anpl-technion/anpl_mrbsp/wiki/Tutorials/Tutorial1)**:
 Load robot in gazebo, move it manually with the keyboard controller and view its sensors in RVIZ.
 
 - **[Tutorial 2](https://github.com/anpl-technion/anpl_mrbsp/wiki/Tutorials/Tutorial2)**:
