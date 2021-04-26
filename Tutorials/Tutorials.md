@@ -8,6 +8,8 @@
 
 If it is installed elsewhere, change the path to anpl_mrbsp to the placed where it is installed.
 
+All the files necessary for the tutorial scenarios to run were created in advance. The tutorials can be run without any preparation procedures . You can skip parts of the tutorial dealing with creating and moving files, proceed to launching (roslaunch commands). If you prefer to go over the tutorials from the beginning, delete [WORKSPACE_PATH]src/anpl_mrbsp/scenarios/anpl_mrbsp_tutorials folder
+
 ---
 
 
