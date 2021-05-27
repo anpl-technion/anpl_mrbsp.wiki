@@ -126,4 +126,4 @@ connect_vpn() {
 
 
 
-**[Back to Remote Connection](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Remote Connection/Remote Connection)**
+**[Back to Remote Connection](https://github.com/ANPL/anpl_mrbsp/wiki/Remote Connection/Remote Connection)**

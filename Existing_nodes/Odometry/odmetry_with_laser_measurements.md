@@ -136,4 +136,4 @@ Odometry node for keyframe with laser measurements.
 
 -----
 
-**[Back to odometry node implementations](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Existing_nodes/Odometry/Odometry%20node%20implementations)**
+**[Back to odometry node implementations](https://github.com/ANPL/anpl_mrbsp/wiki/Existing_nodes/Odometry/Odometry_node_implementations)**

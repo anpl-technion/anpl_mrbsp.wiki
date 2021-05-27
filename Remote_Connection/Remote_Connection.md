@@ -1,6 +1,6 @@
 #### Remote Connections
 
-- **[List of IP and specs](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Remote%20Connection/List%20of%20IP%20and%20specs)**:
+- **[List of IP and specs](https://github.com/ANPL/anpl_mrbsp/wiki/Remote_Connection/List_of_IP_and_specs)**:
 
 
-**[Back to anpl_mrbsp wiki home](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Home)**
+**[Back to anpl_mrbsp wiki home](https://github.com/ANPL/anpl_mrbsp/wiki/Home)**

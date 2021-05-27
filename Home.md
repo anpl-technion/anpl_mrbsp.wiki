@@ -70,10 +70,10 @@ For easy installation, check installation scripts repository: [mrbsp_installatio
 - [OCTOMAP](https://octomap.github.io/) (Probabilistic 3D Mapping)
 - [OMPL](https://ompl.kavrakilab.org/) (Open Motion Planning Library)
 - [MAVROS](http://wiki.ros.org/mavros) (link between mavlin and ros)
-- [diverse_short_paths](https://bitbucket.org/caleb_voss/diverse_short_paths) (find k short paths to the goal)
+- [diverse_short_paths](https://github.com/caleb_voss/diverse_short_paths) (find k short paths to the goal)
 - [pioneer desccription](https://github.com/MobileRobots/amr-ros-config)
-- [anpl ros infrastructure](https://bitbucket.org/ANPL/anpl_ros_infrastructur)
-- [pioneer keyboard controller](https://bitbucket.org/ANPL/pioneer_keyop)
+- [anpl ros infrastructure](https://github.com/ANPL/anpl_ros_infrastructur)
+- [pioneer keyboard controller](https://github.com/ANPL/pioneer_keyop)
 - [ros aria](https://github.com/amor-ros-pkg/rosaria) (connect pioneer robot)
 
 ***
@@ -120,9 +120,9 @@ WS_PATH=~/ANPL/infrastructure/$WS_NAME
 PREFIX=/usr/ANPLprefix
 
 cd $WS_PATH/src
-git clone https://bitbucket.org/ANPL/pioneer_keyop
-git clone https://bitbucket.org/ANPL/anpl_ros_infrastructur anpl_inf
-git clone https://bitbucket.org/ANPL/anpl_mrbsp
+git clone https://github.com/ANPL/pioneer_keyop
+git clone https://github.com/ANPL/anpl_ros_infrastructur anpl_inf
+git clone https://github.com/ANPL/anpl_mrbsp
 git clone https://github.com/MobileRobots/amr-ros-config
 
 #copy cmake files that node will find anpl libs.

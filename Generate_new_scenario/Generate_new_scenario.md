@@ -55,7 +55,7 @@ gedit robot_B.launch
 gedit centralized_machine.launch
 ...
 ```
-[Launch file example](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Generate_new_scenario/Launch%20file%20example)
+[Launch file example](https://github.com/ANPL/anpl_mrbsp/wiki/Generate_new_scenario/Launch_file_example)
 
 - Go back to the scenario folder
 ```
@@ -72,7 +72,7 @@ gedit node3.yaml
 ```
 **note:** When copy paste configuration from scenarios that are already exists, check if the loaded parameters fit your needs!
 
-[Configuration file example](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Generate_new_scenario/Configuration%20file%20example)
+[Configuration file example](https://github.com/ANPL/anpl_mrbsp/wiki/Generate_new_scenario/Configuration_file_example)
 
 - Run the launch files (Its recommended to run each launch file in separate terminal)
 ```
@@ -81,4 +81,4 @@ roslaunch {NEW_SCENARIO_NAME} {launch_file_name}
 
 -----
 
-**[Back to anpl_mrbsp wiki home](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Home)**
+**[Back to anpl_mrbsp wiki home](https://github.com/ANPL/anpl_mrbsp/wiki/Home)**

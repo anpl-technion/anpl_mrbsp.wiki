@@ -122,4 +122,4 @@ Simulink model has ROS messages with variable-length arrays. These arrays will b
 
 -----
 
-**[Back to controllers implemetations](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Existing_nodes/Controller/Controller%20node%20implementations)**
+**[Back to controllers implemetations](https://github.com/ANPL/anpl_mrbsp/wiki/Existing_nodes/Controller/Controller_node_implementations)**
