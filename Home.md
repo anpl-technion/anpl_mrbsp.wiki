@@ -5,10 +5,10 @@
 
 ## Useful wiki pages:
 * [High level code structure](https://github.com/anpl-technion/anpl_mrbsp/wiki/High-level-code-structure)
-* [Implement new node](https://github.com/anpl-technion/anpl_mrbsp/wiki/Implement_new_node/Implement%20new%20node)
-* [Implement new scenario](https://github.com/anpl-technion/anpl_mrbsp/wiki/Generate_new_scenario/Generate%20new%20scenario)
-* [Existing nodes](https://github.com/anpl-technion/anpl_mrbsp/wiki/Existing_nodes/Existing%20nodes)
-* [Existing scenarios](https://github.com/anpl-technion/anpl_mrbsp/wiki/Existing_scenarios/Existing%20scenarios)
+* [Implement new node](https://github.com/anpl-technion/anpl_mrbsp/wiki/Implement_new_node/Implement_new_node)
+* [Implement new scenario](https://github.com/anpl-technion/anpl_mrbsp/wiki/Generate_new_scenario/Generate_new_scenario)
+* [Existing nodes](https://github.com/anpl-technion/anpl_mrbsp/wiki/Existing_nodes/Existing_nodes)
+* [Existing scenarios](https://github.com/anpl-technion/anpl_mrbsp/wiki/Existing_scenarios/Existing_scenarios)
 * [Tutorials](https://github.com/anpl-technion/anpl_mrbsp/wiki/Tutorials/Tutorials)
 * [FAQ](https://github.com/anpl-technion/anpl_mrbsp/wiki/FAQ/FAQ)
 
