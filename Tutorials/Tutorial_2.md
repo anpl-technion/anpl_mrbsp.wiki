@@ -86,4 +86,4 @@ octovis octomap.ot
 
 ----
 
-**[Back to anpl_mrbsp tutorials](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Tutorials)**
+**[Back to anpl_mrbsp tutorials](Tutorials)**

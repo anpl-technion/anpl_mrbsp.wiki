@@ -71,4 +71,4 @@ roscd anpl_mrbsp_tutorials/scripts
 
 ----
 
-**[Back to mrbsp_ros tutorials](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Tutorials)**
+**[Back to mrbsp_ros tutorials](Tutorials)**

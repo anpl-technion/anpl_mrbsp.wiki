@@ -11,7 +11,7 @@ catkin build
 
 -  Open a new terminal.
 
--  Create a new scenario [(instructions)](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Generate_new_scenario/Generate%20new%20scenario).
+-  Create a new scenario [(instructions)](Generate_new_scenario).
 _Name it **"anpl_mrbsp_tutorials"**. Do not create any launch files._
 
 - Copy exercise1 files from the tutorials folder to new scenario folder:
@@ -52,4 +52,4 @@ roslaunch anpl_mrbsp_tutorials exercise1_rviz.launch
 
 ----
 
-**[Back to mrbsp_ros tutorials](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Tutorials/Tutorials)**
+**[Back to mrbsp_ros tutorials](Tutorials)**
