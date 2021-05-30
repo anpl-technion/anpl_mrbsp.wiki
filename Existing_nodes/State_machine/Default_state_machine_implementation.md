@@ -117,4 +117,4 @@ Default implementation mrbsp_ros robots state machine.
 
 -----
 
-**[Back to state machine node implementations](https://github.com/ANPL/anpl_mrbsp/wiki/Existing_nodes/State_machine/State_machine_node_implementations)**
+**[Back to state machine node implementations](State_machine_node_implementations)**

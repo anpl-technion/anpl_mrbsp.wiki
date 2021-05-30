@@ -20,4 +20,4 @@
 
 -----
 
-**[Back to anpl_mrbsp wiki home](https://github.com/anpl-technion/anpl_mrbsp/wiki/Home)**
+**[Back to anpl_mrbsp wiki home](Home)**

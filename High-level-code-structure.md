@@ -14,7 +14,7 @@
 
 In addition, the code can be implemented as centralized / decentralized system.
 
-You should read [anpl workshop](https://github.com/anpl-technion/anpl_mrbsp/wiki/ANPL_Software_Infrastructure_Workshop.pdf)
+You should read [anpl workshop](ANPL_Software_Infrastructure_Workshop.pdf)
 
 -----
 
@@ -98,4 +98,4 @@ packages.
 
 -----
 
-**[Back to mrbsp_ros wiki home](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Home)**
+**[Back to mrbsp_ros wiki home](Home)**

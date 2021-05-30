@@ -15,18 +15,18 @@ All the files necessary for the tutorial scenarios to run were created in advanc
 
 #### Tutorials
 
-- **[Tutorial 1](https://github.com/anpl-technion/anpl_mrbsp/wiki/Tutorials/Tutorials1)**:
+- **[Tutorial 1](Tutorials1)**:
 Load robot in gazebo, move it manually with the keyboard controller and view its sensors in RVIZ.
 
-- **[Tutorial 2](https://github.com/anpl-technion/anpl_mrbsp/wiki/Tutorials/Tutorial2)**:
+- **[Tutorial 2](Tutorial2)**:
 Create a passive slam scenario for one robot. Move the robot with the keyboard controller and examine the results in matlab.
 
-- **[Tutorial 3](https://github.com/anpl-technion/anpl_mrbsp/wiki/Tutorials/Tutorial3)**:
+- **[Tutorial 3](Tutorial3)**:
 Create an active scenario with two robots. Use the interactive action generator and choose manually the best trajectory in matlab.
 
-- **[Tutorial 4](https://github.com/anpl-technion/anpl_mrbsp/wiki/Tutorials/Tutorial4)**:
+- **[Tutorial 4](Tutorial4)**:
 Create full active scenario. Use fully autonomous planner, with PRM sampling, and choose the best path according to cost function in C++.
 
 -----
 
-**[Back to anpl_mrbsp wiki home](https://bitbucket.org/ANPL/anpl_mrbsp/wiki/Home)**
+**[Back to anpl_mrbsp wiki home](Home)**
