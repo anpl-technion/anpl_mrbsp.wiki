@@ -1,6 +1,6 @@
 ## Existing implementation
 
-**[Odometry node](./Odometry/Odometry_node_implementations)**
+**[Odometry node](Existing_nodes/Odometry/Odometry_node_implementations)**
 
 **[Data association node](https://github.com/anpl-technion/anpl_mrbsp/wiki/Existing_nodes/DA/Data_association_node_implemetations)**
 
