@@ -8,7 +8,7 @@
 
 **[Map node](https://github.com/ANPL/anpl_mrbsp/wiki/Existing_nodes/Map/Map_node_implementations)**
 
-**[State machine node](https://github.com/ANPL/anpl_mrbsp/wiki/Existing_nodes/State_machine/State_machine_node_implementations)**
+**[State machine node](https://github.com/anpl_mrbsp/wiki/Existing_nodes/State_machine/State_machine_node_implementations)**
 
 **[Action generator node](https://github.com/ANPL/anpl_mrbsp/wiki/Existing_nodes/Action_generator/Action_generator_node_implementations)**
 
